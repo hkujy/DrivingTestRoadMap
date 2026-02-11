@@ -1,0 +1,7 @@
+{
+  "name": "Heysham Route Master",
+  "description": "A specialized tool for UK driving test candidates to extract, visualize, and print test routes from official DVSA/PassMeFast documents using AI.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
